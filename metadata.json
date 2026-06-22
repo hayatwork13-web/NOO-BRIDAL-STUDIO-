@@ -1,0 +1,6 @@
+{
+  "name": "Noor Beauty Salon",
+  "description": "Premium ladies beauty salon and bridal studio website with instant WhatsApp appointments, service catalog, and contact details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
